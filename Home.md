@@ -3,30 +3,30 @@
 ## HowTo: Vermeiden von Staus und Merge-Errors auf der A9 Richtung Git Repository 
 <ol>
 <li>
-### 1. Fetch and merge changes from the remote
-In der Shell mit $ git fetch und $ git merge ~branchname~
+###Fetch and merge changes from the remote
+<p>In der Shell mit $ git fetch und $ git merge ~branchname~</p>
 </li>
 <li>
-### 2. Create a branch to work on a new project feature
-Branche(s?) anzeigen lassen: $ git branch
+###Create a branch to work on a new project feature
+<p>Branche(s?) anzeigen lassen: $ git branch
 Einen neuen branch erstellen: $ git branch ~sinnvoller branchname~
 Branch wechseln: $ git checkout ~branchname~
 Branch mit dem aktuellen branch mergen: $ git merge ~branchname~
-Branch löschen: $ git branch -d ~branchname~
+Branch löschen: $ git branch -d ~branchname~</p>
 </li>
 <li>
-### 3. Develop the feature on your branch and commit your work
-Commiten: $ git commit -m "~sinnvolle Nachricht~"
-Richtig Zucker wäre es, wenn ihr euch eure Projekte so wählt, das eure commit messages nicht länger als 50 Zeichen sind (Sonst ist das cancer für Leute, die die Shell benutzen). Danke im Vorraus.
+###Develop the feature on your branch and commit your work
+<p>Commiten: $ git commit -m "~sinnvolle Nachricht~"
+Richtig Zucker wäre es, wenn ihr euch eure Projekte so wählt, das eure commit messages nicht länger als 50 Zeichen sind (Sonst ist das cancer für Leute, die die Shell benutzen). Danke im Vorraus.</p>
 </li>
 <li>
-### 4. Fetch and merge from the remote again (in case new commits were made while you were working)
-Siehe 1.
+###Fetch and merge from the remote again (in case new commits were made while you were working)
+<p>Siehe 1.</p>
 </li>
 <li>
-### 5. Push your branch up to the remote for review
-Pushen: $ git push
-Status überprüfen: $ git status
+###Push your branch up to the remote for review
+<p>Pushen: $ git push
+Status überprüfen: $ git status</p>
 </li>
 
 
