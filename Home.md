@@ -6,6 +6,7 @@
 ## 4. Fetch and merge from the remote again (in case new commits were made while you were working)
 ## 5. Push your branch up to the remote for review
 
+### Ach ja, eine Commit-Message sollte nur ~50 Zeichen haben, wenn ihr da drüber liegt, dann ballert ihr zu viel in einen Commit!
 
 Welcome to the ICGWS1617 wiki!
 
