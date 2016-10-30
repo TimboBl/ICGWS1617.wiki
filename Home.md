@@ -1,15 +1,31 @@
-# +++ Noch einmal von CodeCademy, weil ihr ja alle keine Zeit dafür habt: +++
+# Welcome to the ICGWS1617 Wiki!
 
-## 1. Fetch and merge changes from the remote
-## 2. Create a branch to work on a new project feature
-## 3. Develop the feature on your branch and commit your work
-## 4. Fetch and merge from the remote again (in case new commits were made while you were working)
-## 5. Push your branch up to the remote for review
+## HowTo: Vermeiden von Staus und Merge-Errors auf der A9 Richtung Git Repository 
 
-### Ach ja, eine Commit-Message sollte nur ~50 Zeichen haben, wenn ihr da drüber liegt, dann ballert ihr zu viel in einen Commit!
+### 1. Fetch and merge changes from the remote
+In der Shell mit $ git fetch und $ git merge <branchname>
 
-Welcome to the ICGWS1617 wiki!
+### 2. Create a branch to work on a new project feature
+Branche(s?) anzeigen lassen: $ git branch
+Einen neuen branch erstellen: $ git branch <sinnvoller branchname>
+Branch wechseln: $ git checkout <branchname>
+Branch mit dem aktuellen branch mergen: $ git merge <branchname>
+Branch löschen: $ git branch -d <branchname>
+
+### 3. Develop the feature on your branch and commit your work
+Commiten: $ git commit -m "<sinnvolle Nachricht>"
+
+### 4. Fetch and merge from the remote again (in case new commits were made while you were working)
+Siehe 1.
+
+### 5. Push your branch up to the remote for review
+Pushen: $ git push
+Status überprüfen: $ git status
+
+Richtig Zucker wäre es, wenn ihr euch eure Projekte so wählt, dass eure commit messages nicht länger als 50 Zeichen sind (Sonst ist das cancer für Leute, die die Shell benutzen). Danke im Vorraus.
 
 
+
++++++++
 Hier einmal ganz kurz zur Arbeit mit Git!
 Jedes Gruppenmitglied macht bitte seinen eigenen Branch für seine Änderungen. Bevor man diese Änderungen merged, committed man sie auf den eigenen Branch, pullt dann den remote und merged erst dann! So vermeidet man, dass Code zerschossen wird und, dass es zu riesiger Verwirrung und/oder viel Arbeit für einzelene kommt.
