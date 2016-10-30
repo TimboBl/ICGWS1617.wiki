@@ -3,17 +3,17 @@
 ## HowTo: Vermeiden von Staus und Merge-Errors auf der A9 Richtung Git Repository 
 
 ### 1. Fetch and merge changes from the remote
-In der Shell mit $ git fetch und $ git merge <branchname>
+In der Shell mit $ git fetch und $ git merge ~branchname~
 
 ### 2. Create a branch to work on a new project feature
 Branche(s?) anzeigen lassen: $ git branch
-Einen neuen branch erstellen: $ git branch <sinnvoller branchname>
-Branch wechseln: $ git checkout <branchname>
-Branch mit dem aktuellen branch mergen: $ git merge <branchname>
-Branch löschen: $ git branch -d <branchname>
+Einen neuen branch erstellen: $ git branch ~sinnvoller branchname~
+Branch wechseln: $ git checkout ~branchname~
+Branch mit dem aktuellen branch mergen: $ git merge ~branchname~
+Branch löschen: $ git branch -d ~branchname~
 
 ### 3. Develop the feature on your branch and commit your work
-Commiten: $ git commit -m "<sinnvolle Nachricht>"
+Commiten: $ git commit -m "~sinnvolle Nachricht~"
 
 ### 4. Fetch and merge from the remote again (in case new commits were made while you were working)
 Siehe 1.
