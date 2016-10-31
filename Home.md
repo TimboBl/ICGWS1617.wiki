@@ -5,6 +5,7 @@
 <li>
 <h3>Fetch and merge changes from the remote</h3>
 <p>In der Shell mit $ git fetch und $ git merge ~branchname~</p>
+<p>Fetch bedeutet hier, dass ihr nur die Änderungen aus dem Repo holt die online sind. Eure Änderungen werden nicht verändert! Das bedeutet, dass ihr git fetch aufrufen könnt, und alle remote changes gepullt werden aber ihr keinen commit machen müsst.
 </li>
 <li>
 <h3>Create a branch to work on a new project feature</h3>
